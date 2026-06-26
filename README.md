@@ -1,1 +1,2 @@
 # public
+Testing solana CLI
